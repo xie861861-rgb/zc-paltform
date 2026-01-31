@@ -1,0 +1,7 @@
+{
+  "name": "智策云",
+  "description": "基于司法大数据的中小微企业流动性服务商，提供资质预审、资产匹配及融资分析一站式企业智能融资服务。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
